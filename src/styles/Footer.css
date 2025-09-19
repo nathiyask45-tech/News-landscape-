@@ -1,0 +1,40 @@
+footer{
+    background-color: rgb(27, 26, 24);
+}
+
+.footer{
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 11vh 4vw;
+}
+
+.footer ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.footer ul li{
+    color: rgb(239, 232, 232);
+    list-style: none;
+    cursor: pointer;
+}
+
+.footer ul li:hover{
+    color: aliceblue;
+    transform: scaleX(1.1);
+    transition: 0.5s ease-in-out;
+}
+
+footer hr{
+    color: aliceblue;
+}
+
+footer p{
+    color: aliceblue;
+    margin: 0;
+    text-align: center;
+    padding-bottom: 3vh;
+}
